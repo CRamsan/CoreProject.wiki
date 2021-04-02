@@ -1,1 +1,1 @@
-Welcome to the PetProject wiki!
+Welcome to the wiki
